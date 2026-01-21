@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Login page */
+.login-body {
+    background: #0f4c75;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.login-box button {
+    padding: 10px 20px;
+    background: #0f4c75;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Home page */
+.navbar {
+    background: #0f4c75;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.hero {
+    background: url("https://images.unsplash.com/photo-1502920514313-52581002a659") no-repeat center;
+    background-size: cover;
+    color: white;
+    padding: 80px;
+    text-align: center;
+}
+
+.options {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.card {
+    background: #eaeaea;
+    padding: 30px;
+    width: 180px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.page-content {
+    padding: 40px;
+    text-align: center;
+}
+
+.page-content select {
+    padding: 10px;
+    width: 200px;
+}
+
+.page-content button {
+    padding: 12px 25px;
+    background: #0f4c75;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.sos-btn {
+    background: red;
+    font-size: 18px;
+    margin-top: 20px;
+}
